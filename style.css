@@ -1,0 +1,5 @@
+.carousel-item img {
+    height: 850px;       /* altura fija */
+    object-fit: cover;   /* recorta sin deformar */
+    width: 100%;         /* ocupa todo el ancho */
+}
